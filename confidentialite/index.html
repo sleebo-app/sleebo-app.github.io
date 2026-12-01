@@ -1,64 +1,352 @@
-S
-Sleebo
-Français
-English
-Español
-Português
-Politique de confidentialité de Sleebo
-Mise à jour le 30 novembre 2026
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sleebo Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+  :root {
+    --night: #1F1C36; --night-2: #2C2850; --moon: #F6E3B0; --gold: #F2C879;
+    --bg: #F7F2E6; --paper: #FFFBF2; --ink: #2E2433; --ink-soft: #5E5468;
+    --line: #E3D8C2; --accent: #B4532A;
+    --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Arial Rounded MT Bold", system-ui, sans-serif;
+    --body: "Source Sans 3", "Segoe UI", Roboto, system-ui, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17142A; --paper: #1F1C36; --ink: #ECE6F5; --ink-soft: #B9B0D0;
+      --line: #3A3560; --accent: #F2C879; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17142A; --paper: #1F1C36; --ink: #ECE6F5; --ink-soft: #B9B0D0;
+    --line: #3A3560; --accent: #F2C879; color-scheme: dark;
+  }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+  .band {
+    background: linear-gradient(180deg, var(--night-2), var(--night));
+    padding-block: 40px 28px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .band-inner, main { max-width: 42rem; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 12px; color: var(--moon); }
+  .brand-mark { width: 44px; height: 44px; border-radius: 12px; background: var(--gold); display: grid; place-items: center; font-family: var(--display); font-weight: 900; color: var(--night); font-size: 22px; flex: none; }
+  .brand-name { font-family: var(--display); font-weight: 900; font-size: 26px; letter-spacing: 0.01em; }
+  .langs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .langs button { font: 600 15px var(--body); color: var(--moon); background: transparent; border: 1.5px solid var(--gold); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--gold); color: var(--night); }
+  .langs button:focus-visible { outline: 3px solid var(--moon); outline-offset: 2px; }
+  main { padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); box-sizing: content-box; }
+  h1 { font-family: var(--display); font-weight: 900; font-size: 32px; line-height: 1.2; margin: 0 0 6px; text-wrap: balance; }
+  .date { color: var(--ink-soft); font-size: 15px; margin: 0 0 22px; }
+  .summary { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 8px; }
+  .summary p { margin: 0; }
+  h2 { font-family: var(--display); font-weight: 700; font-size: 21px; margin: 30px 0 8px; text-wrap: balance; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 1.2em; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+  .mail { font-weight: 600; user-select: all; }
+  footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 15px; }
+</style>
+</head>
+<body>
 
-En bref : Sleebo fonctionne sans compte, sans serveur et sans publicité. Vos réglages, favoris et playlists restent sur votre téléphone. Sur Android, Sleebo envoie des statistiques d'utilisation à Google Analytics for Firebase pour savoir combien de personnes utilisent l'app et dans quels pays. Nous ne vendons aucune donnée.
+<div class="band">
+  <div class="band-inner">
+    <div class="brand"><div class="brand-mark" aria-hidden="true">S</div><div class="brand-name">Sleebo</div></div>
+    <div class="langs" role="group" aria-label="Language / Langue">
+      <button type="button" id="btn-fr" data-lang="fr" aria-pressed="false">Français</button>
+      <button type="button" id="btn-en" data-lang="en" aria-pressed="false">English</button>
+      <button type="button" id="btn-es" data-lang="es" aria-pressed="false">Español</button>
+      <button type="button" id="btn-pt" data-lang="pt" aria-pressed="false">Português</button>
+    </div>
+  </div>
+</div>
 
-Qui sommes-nous
-Sleebo est une application d'ambiances sonores pour s'endormir, disponible sur Android (Google Play) et sur iPhone (App Store). Elle est publiée par un développeur indépendant basé au Canada (Québec). Pour toute question : sleebo.app@gmail.com.
+<main>
+<!-- ===================== FRANÇAIS ===================== -->
+<article id="fr" lang="fr">
+  <h1>Politique de confidentialité de Sleebo</h1>
+  <p class="date">Mise à jour le 30 novembre 2026</p>
+  <div class="summary"><p><strong>En bref :</strong> Sleebo fonctionne sans compte, sans serveur et sans publicité. Vos réglages, favoris et playlists restent sur votre téléphone. Sur Android, Sleebo envoie des statistiques d'utilisation à Google Analytics for Firebase pour savoir combien de personnes utilisent l'app et dans quels pays. Nous ne vendons aucune donnée.</p></div>
 
-Données enregistrées sur votre appareil
-Pour mémoriser vos préférences, Sleebo enregistre localement sur votre téléphone :
+  <h2>Qui sommes-nous</h2>
+  <p>Sleebo est une application d'ambiances sonores pour s'endormir, disponible sur Android (Google Play) et sur iPhone (App Store). Elle est publiée par un développeur indépendant basé au Canada (Québec). Pour toute question : <span class="mail">sleebo.app@gmail.com</span>.</p>
 
-vos réglages (minuterie par défaut, fondus, vibrations, lecture aléatoire) ;
-les volumes de la musique et des sons de chaque ambiance ;
-vos favoris, vos playlists et les images que vous choisissez pour elles ;
-les thèmes que vous avez téléchargés ;
-le dernier thème écouté et le nombre d'ouvertures de l'application.
-Ces informations ne nous sont jamais envoyées. Elles sont supprimées si vous désinstallez l'application.
+  <h2>Données enregistrées sur votre appareil</h2>
+  <p>Pour mémoriser vos préférences, Sleebo enregistre localement sur votre téléphone :</p>
+  <ul>
+    <li>vos réglages (minuterie par défaut, fondus, vibrations, lecture aléatoire) ;</li>
+    <li>les volumes de la musique et des sons de chaque ambiance ;</li>
+    <li>vos favoris, vos playlists et les images que vous choisissez pour elles ;</li>
+    <li>les thèmes que vous avez téléchargés ;</li>
+    <li>le dernier thème écouté et le nombre d'ouvertures de l'application.</li>
+  </ul>
+  <p>Ces informations ne nous sont jamais envoyées. Elles sont supprimées si vous désinstallez l'application.</p>
 
-Photos et appareil photo
-Sleebo accède à vos photos ou à l'appareil photo uniquement si vous choisissez une image pour l'une de vos playlists. L'image choisie reste sur votre téléphone et n'est envoyée nulle part.
+  <h2>Photos et appareil photo</h2>
+  <p>Sleebo accède à vos photos ou à l'appareil photo uniquement si vous choisissez une image pour l'une de vos playlists. L'image choisie reste sur votre téléphone et n'est envoyée nulle part.</p>
 
-Statistiques d'utilisation (Android)
-Sur Android, Sleebo utilise Google Analytics for Firebase, un service de Google, pour mesurer l'utilisation de l'app (nombre d'installations, utilisateurs actifs, pays). Google peut collecter :
+  <h2>Statistiques d'utilisation (Android)</h2>
+  <p>Sur Android, Sleebo utilise Google Analytics for Firebase, un service de Google, pour mesurer l'utilisation de l'app (nombre d'installations, utilisateurs actifs, pays). Google peut collecter :</p>
+  <ul>
+    <li>un identifiant d'installation de l'app ;</li>
+    <li>des informations techniques (modèle de l'appareil, version du système, langue) ;</li>
+    <li>le pays ou la région, déduits de l'adresse IP ;</li>
+    <li>des événements d'utilisation (ouverture de l'app, durée des sessions).</li>
+  </ul>
+  <p>Ces statistiques ne servent pas à afficher de la publicité : Sleebo n'en affiche aucune et n'utilise pas l'identifiant publicitaire de l'appareil. Pour en savoir plus : <a href="https://policies.google.com/technologies/partner-sites?hl=fr" target="_blank" rel="noopener">comment Google utilise les données des applications partenaires</a>.</p>
+  <p>Sur iPhone, Sleebo ne collecte actuellement aucune statistique d'utilisation et n'utilise pas l'identifiant publicitaire.</p>
 
-un identifiant d'installation de l'app ;
-des informations techniques (modèle de l'appareil, version du système, langue) ;
-le pays ou la région, déduits de l'adresse IP ;
-des événements d'utilisation (ouverture de l'app, durée des sessions).
-Ces statistiques ne servent pas à afficher de la publicité : Sleebo n'en affiche aucune et n'utilise pas l'identifiant publicitaire de l'appareil. Pour en savoir plus : comment Google utilise les données des applications partenaires.
+  <h2>Achats</h2>
+  <p>Les achats (version complète et thèmes) sont traités entièrement par Google Play ou l'App Store d'Apple. Nous ne recevons jamais vos coordonnées bancaires ; l'app reçoit seulement la confirmation qu'un achat est valide, afin de débloquer le contenu correspondant.</p>
 
-Sur iPhone, Sleebo ne collecte actuellement aucune statistique d'utilisation et n'utilise pas l'identifiant publicitaire.
+  <h2>Téléchargement des thèmes</h2>
+  <p>Les thèmes achetés sont téléchargés depuis les serveurs de Google Play ou d'Apple, comme une mise à jour d'application. Aucune donnée personnelle ne nous est transmise à cette occasion.</p>
 
-Achats
-Les achats (version complète et thèmes) sont traités entièrement par Google Play ou l'App Store d'Apple. Nous ne recevons jamais vos coordonnées bancaires ; l'app reçoit seulement la confirmation qu'un achat est valide, afin de débloquer le contenu correspondant.
+  <h2>Autorisations</h2>
+  <ul>
+    <li><strong>Lecture en arrière-plan :</strong> pour que le son continue écran éteint ou verrouillé, avec les commandes dans la notification (Android) ou sur l'écran de verrouillage (iPhone).</li>
+    <li><strong>Notifications (Android) :</strong> pour afficher les commandes de lecture.</li>
+    <li><strong>Maintien en éveil (Android) :</strong> pour que la lecture ne s'interrompe pas pendant la nuit.</li>
+    <li><strong>Photos et appareil photo :</strong> seulement si vous choisissez une image pour une playlist.</li>
+  </ul>
+  <p>Sleebo n'accède ni à votre micro, ni à votre position GPS, ni à vos contacts.</p>
 
-Téléchargement des thèmes
-Les thèmes achetés sont téléchargés depuis les serveurs de Google Play ou d'Apple, comme une mise à jour d'application. Aucune donnée personnelle ne nous est transmise à cette occasion.
+  <h2>Partage des données</h2>
+  <p>Nous ne vendons, ne louons et ne partageons aucune donnée personnelle. Les seuls services tiers utilisés sont Google (Firebase sur Android, Google Play) et Apple (App Store), selon leurs propres politiques de confidentialité.</p>
 
-Autorisations
-Lecture en arrière-plan : pour que le son continue écran éteint ou verrouillé, avec les commandes dans la notification (Android) ou sur l'écran de verrouillage (iPhone).
-Notifications (Android) : pour afficher les commandes de lecture.
-Maintien en éveil (Android) : pour que la lecture ne s'interrompe pas pendant la nuit.
-Photos et appareil photo : seulement si vous choisissez une image pour une playlist.
-Sleebo n'accède ni à votre micro, ni à votre position GPS, ni à vos contacts.
+  <h2>Enfants</h2>
+  <p>Sleebo ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment de données les concernant.</p>
 
-Partage des données
-Nous ne vendons, ne louons et ne partageons aucune donnée personnelle. Les seuls services tiers utilisés sont Google (Firebase sur Android, Google Play) et Apple (App Store), selon leurs propres politiques de confidentialité.
+  <h2>Vos droits</h2>
+  <p>Conformément aux lois applicables (dont la Loi 25 au Québec, la LPRPDE au Canada et le RGPD en Europe), vous pouvez demander l'accès, la rectification ou la suppression de vos renseignements personnels. Vos données locales se suppriment en désinstallant l'application. Pour toute demande, y compris concernant les statistiques, écrivez-nous à <span class="mail">sleebo.app@gmail.com</span>. Le développeur est responsable de la protection des renseignements personnels pour Sleebo.</p>
 
-Enfants
-Sleebo ne s'adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment de données les concernant.
+  <h2>Modifications</h2>
+  <p>Nous pouvons mettre à jour cette politique, par exemple lors de l'ajout d'une fonctionnalité. La date en haut de cette page indique la dernière mise à jour.</p>
 
-Vos droits
-Conformément aux lois applicables (dont la Loi 25 au Québec, la LPRPDE au Canada et le RGPD en Europe), vous pouvez demander l'accès, la rectification ou la suppression de vos renseignements personnels. Vos données locales se suppriment en désinstallant l'application. Pour toute demande, y compris concernant les statistiques, écrivez-nous à sleebo.app@gmail.com. Le développeur est responsable de la protection des renseignements personnels pour Sleebo.
+  <footer>Contact : <span class="mail">sleebo.app@gmail.com</span></footer>
+</article>
 
-Modifications
-Nous pouvons mettre à jour cette politique, par exemple lors de l'ajout d'une fonctionnalité. La date en haut de cette page indique la dernière mise à jour.
+<!-- ===================== ENGLISH ===================== -->
+<article id="en" lang="en" hidden>
+  <h1>Sleebo Privacy Policy</h1>
+  <p class="date">Updated November 30, 2026</p>
+  <div class="summary"><p><strong>In short:</strong> Sleebo works without an account, without a server and without ads. Your settings, favorites and playlists stay on your phone. On Android, Sleebo sends usage statistics to Google Analytics for Firebase to know how many people use the app and in which countries. We never sell any data.</p></div>
 
-Contact : sleebo.app@gmail.com
+  <h2>Who we are</h2>
+  <p>Sleebo is an ambient sound app to help you fall asleep, available on Android (Google Play) and iPhone (App Store). It is published by an independent developer based in Canada (Quebec). For any question: <span class="mail">sleebo.app@gmail.com</span>.</p>
+
+  <h2>Data stored on your device</h2>
+  <p>To remember your preferences, Sleebo stores the following locally on your phone:</p>
+  <ul>
+    <li>your settings (default timer, fades, vibrations, shuffle);</li>
+    <li>the music and sound volumes of each ambience;</li>
+    <li>your favorites, your playlists and the images you choose for them;</li>
+    <li>the themes you have downloaded;</li>
+    <li>the last theme you listened to and how many times the app was opened.</li>
+  </ul>
+  <p>This information is never sent to us. It is deleted when you uninstall the app.</p>
+
+  <h2>Photos and camera</h2>
+  <p>Sleebo accesses your photos or camera only if you choose an image for one of your playlists. The chosen image stays on your phone and is not sent anywhere.</p>
+
+  <h2>Usage statistics (Android)</h2>
+  <p>On Android, Sleebo uses Google Analytics for Firebase, a Google service, to measure how the app is used (installs, active users, countries). Google may collect:</p>
+  <ul>
+    <li>an app installation identifier;</li>
+    <li>technical information (device model, system version, language);</li>
+    <li>the country or region, derived from the IP address;</li>
+    <li>usage events (app opens, session length).</li>
+  </ul>
+  <p>These statistics are not used to show ads: Sleebo shows none and does not use the device's advertising ID. Learn more: <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener">how Google uses data from partner apps</a>.</p>
+  <p>On iPhone, Sleebo currently collects no usage statistics and does not use the advertising identifier.</p>
+
+  <h2>Purchases</h2>
+  <p>Purchases (full version and themes) are handled entirely by Google Play or Apple's App Store. We never receive your payment details; the app only receives confirmation that a purchase is valid, in order to unlock the matching content.</p>
+
+  <h2>Theme downloads</h2>
+  <p>Purchased themes are downloaded from Google Play or Apple servers, like an app update. No personal data is sent to us in the process.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Background playback:</strong> so the sound keeps playing with the screen off or locked, with controls in the notification (Android) or on the Lock Screen (iPhone).</li>
+    <li><strong>Notifications (Android):</strong> to show the playback controls.</li>
+    <li><strong>Keep awake (Android):</strong> so playback is not interrupted during the night.</li>
+    <li><strong>Photos and camera:</strong> only if you choose an image for a playlist.</li>
+  </ul>
+  <p>Sleebo does not access your microphone, GPS location or contacts.</p>
+
+  <h2>Data sharing</h2>
+  <p>We do not sell, rent or share any personal data. The only third-party services used are Google (Firebase on Android, Google Play) and Apple (App Store), under their own privacy policies.</p>
+
+  <h2>Children</h2>
+  <p>Sleebo is not directed at children under 13 and does not knowingly collect data about them.</p>
+
+  <h2>Your rights</h2>
+  <p>Under applicable laws (including Quebec's Law 25, Canada's PIPEDA and the GDPR in Europe), you may request access to, correction of or deletion of your personal information. Your local data is deleted by uninstalling the app. For any request, including about statistics, write to <span class="mail">sleebo.app@gmail.com</span>. The developer is the person responsible for the protection of personal information for Sleebo.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy, for example when a feature is added. The date at the top of this page shows the latest update.</p>
+
+  <footer>Contact: <span class="mail">sleebo.app@gmail.com</span></footer>
+</article>
+
+<!-- ===================== ESPAÑOL ===================== -->
+<article id="es" lang="es" hidden>
+  <h1>Política de privacidad de Sleebo</h1>
+  <p class="date">Actualizada el 30 de noviembre de 2026</p>
+  <div class="summary"><p><strong>En resumen:</strong> Sleebo funciona sin cuenta, sin servidor y sin publicidad. Tus ajustes, favoritos y playlists se quedan en tu teléfono. En Android, Sleebo envía estadísticas de uso a Google Analytics for Firebase para saber cuántas personas usan la app y en qué países. Nunca vendemos ningún dato.</p></div>
+
+  <h2>Quiénes somos</h2>
+  <p>Sleebo es una aplicación de sonidos ambientales para dormir, disponible en Android (Google Play) y iPhone (App Store). La publica un desarrollador independiente con sede en Canadá (Quebec). Para cualquier pregunta: <span class="mail">sleebo.app@gmail.com</span>.</p>
+
+  <h2>Datos guardados en tu dispositivo</h2>
+  <p>Para recordar tus preferencias, Sleebo guarda localmente en tu teléfono:</p>
+  <ul>
+    <li>tus ajustes (temporizador predeterminado, fundidos, vibración, reproducción aleatoria);</li>
+    <li>los volúmenes de la música y de los sonidos de cada ambiente;</li>
+    <li>tus favoritos, tus playlists y las imágenes que eliges para ellas;</li>
+    <li>los temas que has descargado;</li>
+    <li>el último tema escuchado y el número de veces que se abrió la aplicación.</li>
+  </ul>
+  <p>Esta información nunca se nos envía. Se elimina al desinstalar la aplicación.</p>
+
+  <h2>Fotos y cámara</h2>
+  <p>Sleebo accede a tus fotos o a la cámara solo si eliges una imagen para una de tus playlists. La imagen elegida se queda en tu teléfono y no se envía a ningún sitio.</p>
+
+  <h2>Estadísticas de uso (Android)</h2>
+  <p>En Android, Sleebo usa Google Analytics for Firebase, un servicio de Google, para medir el uso de la app (instalaciones, usuarios activos, países). Google puede recopilar:</p>
+  <ul>
+    <li>un identificador de instalación de la app;</li>
+    <li>información técnica (modelo del dispositivo, versión del sistema, idioma);</li>
+    <li>el país o la región, deducidos de la dirección IP;</li>
+    <li>eventos de uso (apertura de la app, duración de las sesiones).</li>
+  </ul>
+  <p>Estas estadísticas no se usan para mostrar publicidad: Sleebo no muestra ninguna y no usa el identificador de publicidad del dispositivo. Más información: <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noopener">cómo usa Google los datos de las aplicaciones asociadas</a>.</p>
+  <p>En iPhone, Sleebo no recopila actualmente ninguna estadística de uso y no usa el identificador de publicidad.</p>
+
+  <h2>Compras</h2>
+  <p>Las compras (versión completa y temas) las gestiona íntegramente Google Play o la App Store de Apple. Nunca recibimos tus datos bancarios; la app solo recibe la confirmación de que una compra es válida, para desbloquear el contenido correspondiente.</p>
+
+  <h2>Descarga de temas</h2>
+  <p>Los temas comprados se descargan desde los servidores de Google Play o de Apple, como una actualización de la app. No se nos envía ningún dato personal en ese proceso.</p>
+
+  <h2>Permisos</h2>
+  <ul>
+    <li><strong>Reproducción en segundo plano:</strong> para que el sonido siga con la pantalla apagada o bloqueada, con controles en la notificación (Android) o en la pantalla de bloqueo (iPhone).</li>
+    <li><strong>Notificaciones (Android):</strong> para mostrar los controles de reproducción.</li>
+    <li><strong>Mantener activo (Android):</strong> para que la reproducción no se interrumpa durante la noche.</li>
+    <li><strong>Fotos y cámara:</strong> solo si eliges una imagen para una playlist.</li>
+  </ul>
+  <p>Sleebo no accede a tu micrófono, ubicación GPS ni contactos.</p>
+
+  <h2>Compartir datos</h2>
+  <p>No vendemos, alquilamos ni compartimos ningún dato personal. Los únicos servicios de terceros utilizados son Google (Firebase en Android, Google Play) y Apple (App Store), según sus propias políticas de privacidad.</p>
+
+  <h2>Niños</h2>
+  <p>Sleebo no está dirigida a menores de 13 años y no recopila a sabiendas datos sobre ellos.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Según las leyes aplicables (incluidas la Ley 25 de Quebec, la PIPEDA de Canadá y el RGPD en Europa), puedes solicitar el acceso, la rectificación o la eliminación de tus datos personales. Tus datos locales se eliminan al desinstalar la aplicación. Para cualquier solicitud, incluidas las estadísticas, escríbenos a <span class="mail">sleebo.app@gmail.com</span>. El desarrollador es el responsable de la protección de los datos personales de Sleebo.</p>
+
+  <h2>Cambios</h2>
+  <p>Podemos actualizar esta política, por ejemplo al añadir una función. La fecha en la parte superior de esta página indica la última actualización.</p>
+
+  <footer>Contacto: <span class="mail">sleebo.app@gmail.com</span></footer>
+</article>
+
+<!-- ===================== PORTUGUÊS ===================== -->
+<article id="pt" lang="pt" hidden>
+  <h1>Política de privacidade do Sleebo</h1>
+  <p class="date">Atualizada em 30 de novembro de 2026</p>
+  <div class="summary"><p><strong>Em resumo:</strong> o Sleebo funciona sem conta, sem servidor e sem anúncios. Suas configurações, favoritos e playlists ficam no seu telefone. No Android, o Sleebo envia estatísticas de uso ao Google Analytics for Firebase para saber quantas pessoas usam o app e em quais países. Nunca vendemos nenhum dado.</p></div>
+
+  <h2>Quem somos</h2>
+  <p>O Sleebo é um aplicativo de sons ambientes para dormir, disponível no Android (Google Play) e no iPhone (App Store). Ele é publicado por um desenvolvedor independente sediado no Canadá (Quebec). Para qualquer dúvida: <span class="mail">sleebo.app@gmail.com</span>.</p>
+
+  <h2>Dados salvos no seu dispositivo</h2>
+  <p>Para lembrar suas preferências, o Sleebo salva localmente no seu telefone:</p>
+  <ul>
+    <li>suas configurações (temporizador padrão, transições, vibração, modo aleatório);</li>
+    <li>os volumes da música e dos sons de cada ambiente;</li>
+    <li>seus favoritos, suas playlists e as imagens que você escolhe para elas;</li>
+    <li>os temas que você baixou;</li>
+    <li>o último tema ouvido e o número de vezes que o aplicativo foi aberto.</li>
+  </ul>
+  <p>Essas informações nunca são enviadas para nós. Elas são apagadas quando você desinstala o aplicativo.</p>
+
+  <h2>Fotos e câmera</h2>
+  <p>O Sleebo acessa suas fotos ou a câmera somente se você escolher uma imagem para uma das suas playlists. A imagem escolhida fica no seu telefone e não é enviada para lugar nenhum.</p>
+
+  <h2>Estatísticas de uso (Android)</h2>
+  <p>No Android, o Sleebo usa o Google Analytics for Firebase, um serviço do Google, para medir o uso do app (instalações, usuários ativos, países). O Google pode coletar:</p>
+  <ul>
+    <li>um identificador de instalação do app;</li>
+    <li>informações técnicas (modelo do dispositivo, versão do sistema, idioma);</li>
+    <li>o país ou a região, deduzidos do endereço IP;</li>
+    <li>eventos de uso (abertura do app, duração das sessões).</li>
+  </ul>
+  <p>Essas estatísticas não são usadas para exibir anúncios: o Sleebo não exibe nenhum e não usa o ID de publicidade do dispositivo. Saiba mais: <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noopener">como o Google usa dados de apps parceiros</a>.</p>
+  <p>No iPhone, o Sleebo atualmente não coleta nenhuma estatística de uso e não usa o identificador de publicidade.</p>
+
+  <h2>Compras</h2>
+  <p>As compras (versão completa e temas) são processadas inteiramente pelo Google Play ou pela App Store da Apple. Nunca recebemos seus dados bancários; o app recebe apenas a confirmação de que uma compra é válida, para liberar o conteúdo correspondente.</p>
+
+  <h2>Download dos temas</h2>
+  <p>Os temas comprados são baixados dos servidores do Google Play ou da Apple, como uma atualização do app. Nenhum dado pessoal é enviado para nós nesse processo.</p>
+
+  <h2>Permissões</h2>
+  <ul>
+    <li><strong>Reprodução em segundo plano:</strong> para que o som continue com a tela desligada ou bloqueada, com controles na notificação (Android) ou na tela de bloqueio (iPhone).</li>
+    <li><strong>Notificações (Android):</strong> para exibir os controles de reprodução.</li>
+    <li><strong>Manter ativo (Android):</strong> para que a reprodução não seja interrompida durante a noite.</li>
+    <li><strong>Fotos e câmera:</strong> somente se você escolher uma imagem para uma playlist.</li>
+  </ul>
+  <p>O Sleebo não acessa seu microfone, localização GPS ou contatos.</p>
+
+  <h2>Compartilhamento de dados</h2>
+  <p>Não vendemos, alugamos nem compartilhamos nenhum dado pessoal. Os únicos serviços de terceiros usados são o Google (Firebase no Android, Google Play) e a Apple (App Store), de acordo com as políticas de privacidade deles.</p>
+
+  <h2>Crianças</h2>
+  <p>O Sleebo não é destinado a crianças menores de 13 anos e não coleta intencionalmente dados sobre elas.</p>
+
+  <h2>Seus direitos</h2>
+  <p>De acordo com as leis aplicáveis (incluindo a Lei 25 do Quebec, a PIPEDA do Canadá, o RGPD na Europa e a LGPD no Brasil), você pode solicitar acesso, correção ou exclusão dos seus dados pessoais. Seus dados locais são apagados ao desinstalar o aplicativo. Para qualquer solicitação, inclusive sobre as estatísticas, escreva para <span class="mail">sleebo.app@gmail.com</span>. O desenvolvedor é o responsável pela proteção dos dados pessoais do Sleebo.</p>
+
+  <h2>Alterações</h2>
+  <p>Podemos atualizar esta política, por exemplo ao adicionar um recurso. A data no topo desta página indica a última atualização.</p>
+
+  <footer>Contato: <span class="mail">sleebo.app@gmail.com</span></footer>
+</article>
+</main>
+
+<script>
+  (function () {
+    var langs = ["fr", "en", "es", "pt"];
+    function show(lang) {
+      langs.forEach(function (l) {
+        document.getElementById(l).hidden = l !== lang;
+        document.getElementById("btn-" + l).setAttribute("aria-pressed", String(l === lang));
+      });
+      document.documentElement.lang = lang;
+    }
+    var start = (location.hash || "").slice(1);
+    if (langs.indexOf(start) < 0) {
+      var nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+      start = langs.indexOf(nav) >= 0 ? nav : "en";
+    }
+    show(start);
+    document.querySelectorAll(".langs button").forEach(function (b) {
+      b.addEventListener("click", function () { show(b.dataset.lang); });
+    });
+  })();
+</script>
+</body>
+</html>
